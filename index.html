@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Projeto Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <table>
+        <tr>
+            <td colspan="4"><input type="text" id="display" disabled></td>
+        </tr>
+        <tr>
+            <td colspan="3"><button style="width: 100%" class="clear" onclick="limpar()">C</button></td>
+            <td><button class="op" onclick="inserir('/')">/</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="inserir('7')">7</button></td>
+            <td><button onclick="inserir('8')">8</button></td>
+            <td><button onclick="inserir('9')">9</button></td>
+            <td><button class="op" onclick="inserir('*')">×</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="inserir('4')">4</button></td>
+            <td><button onclick="inserir('5')">5</button></td>
+            <td><button onclick="inserir('6')">6</button></td>
+            <td><button class="op" onclick="inserir('-')">-</button></td>
+        </tr>
+        <tr>
+            <td><button onclick="inserir('1')">1</button></td>
+            <td><button onclick="inserir('2')">2</button></td>
+            <td><button onclick="inserir('3')">3</button></td>
+            <td><button class="op" onclick="inserir('+')">+</button></td>
+        </tr>
+        <tr>
+            <td colspan="2"><button style="width: 100%" onclick="inserir('0')">0</button></td>
+            <td><button onclick="inserir('.')">.</button></td>
+            <td><button class="equal" onclick="calcular()">=</button></td>
+        </tr>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
