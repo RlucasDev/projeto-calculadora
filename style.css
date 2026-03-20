@@ -26,3 +26,7 @@
         .equal {
             background: #005089; color: white;
         }
+        .del{
+            background: #003157; color: white;
+            border-radius: 7px;
+        }

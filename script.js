@@ -19,3 +19,7 @@ function calcular() {
         setTimeout(limpar, 1500);
     }
 }
+
+function apagar() {
+    display.value = display.value.slice(0, 1);
+}
